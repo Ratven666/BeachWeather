@@ -183,3 +183,10 @@ fabric.properties
 
 # idea folder, uncomment if you don't need it
 .idea
+data/
+
+*.db
+
+SECRET.py
+
+test.py
